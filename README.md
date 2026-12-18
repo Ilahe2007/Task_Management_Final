@@ -25,7 +25,7 @@ The model (CDM, LDM, relational schema, data dictionary) is in [`taskmanager/sql
 
 | Conceptual (Chen) | Logical (cardinalities) | Relational schema |
 |---|---|---|
-| ![CDM](taskmanager/sql/model/Ilaha_Algayeva_CDM_graph.png) | ![LDM](taskmanager/sql/model/Ilaha_Algayeva_LDM_graph.png) | ![Relational](taskmanager/sql/model/Ilaha_Algayeva_Relational_Schema_graph.png) |
+| ![CDM](Ilaha_Algayeva_CDM_graph.png) | ![LDM](Ilaha_Algayeva_LDM_graph.png) | ![Relational](Ilaha_Algayeva_Relational_Schema_graph.png) |
 
 ## Run it
 

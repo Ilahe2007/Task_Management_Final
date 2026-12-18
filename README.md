@@ -7,7 +7,7 @@ Back-End Web Programming 2 - homework project (PHP 8 / MySQL).
 
 A single-user task manager: tasks with priority, status, difficulty, progress, deadline, several categories and tags each; a dashboard with filters, search, sorting and pagination; a drag-and-drop board; statistics with charts; archive, CSV export and a printable view.
 
-![Dashboard](taskmanager/docs/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Technical overview
 

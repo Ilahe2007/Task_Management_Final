@@ -1,0 +1,50 @@
+/* Printable summary. On screen it looks like a sheet of paper; the toolbar is hidden when printing. */
+
+* { box-sizing: border-box; }
+
+body {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 32px;
+    font: 13px/1.45 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    color: #27191f;
+    background: #fff;
+}
+
+.toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+.toolbar a { color: #c2255c; font-weight: 600; text-decoration: none; }
+.toolbar button {
+    padding: 9px 16px;
+    border: 0;
+    border-radius: 9px;
+    background: #d6336c;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+header { border-bottom: 2px solid #27191f; padding-bottom: 10px; margin-bottom: 18px; }
+h1 { font-family: Georgia, serif; font-size: 26px; margin: 0 0 4px; }
+header p { margin: 0; color: #555; }
+
+.figures { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-bottom: 18px; }
+.figures div { border: 1px solid #ccc; border-radius: 8px; padding: 10px; color: #555; }
+.figures span { display: block; font-size: 22px; font-weight: 700; color: #27191f; }
+
+.counts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 22px; }
+
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; font-weight: 700; font-size: 14px; padding-bottom: 6px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #ddd; vertical-align: top; }
+.counts td { text-align: right; font-variant-numeric: tabular-nums; }
+.tasks thead th { border-bottom: 2px solid #27191f; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+.tasks small { color: #666; }
+.tasks tr.late td:last-child { color: #b42b2c; font-weight: 600; }
+.tasks tr { page-break-inside: avoid; }
+
+@media print {
+    .toolbar { display: none; }
+    body { padding: 0; }
+    @page { margin: 16mm; }
+}
